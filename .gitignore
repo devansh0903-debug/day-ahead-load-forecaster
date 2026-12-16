@@ -1,0 +1,23 @@
+
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.streamlit/secrets.toml
+
+# Operating system
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+
+# Large datasets (keep raw data outside Git if necessary)
+# data/raw/
+
+# Temporary files
+*.log

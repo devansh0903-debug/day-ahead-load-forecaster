@@ -1,0 +1,3 @@
+model,test_rows,training_time_sec,mae_mw,rmse_mw,mape_pct
+Same-Hour-Previous-Day Baseline,125352,0.0,371.9881668421724,485.878012737403,3.5161930165765014
+Gradient Boosting Regressor,125352,192.9,522.8325126464404,684.3199683010604,4.830156116276831

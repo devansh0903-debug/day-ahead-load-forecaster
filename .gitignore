@@ -18,6 +18,7 @@ Thumbs.db
 
 # Large datasets (keep raw data outside Git if necessary)
 # data/raw/
+data/processed/mp_day_ahead_training.csv
 
 # Temporary files
 *.log
